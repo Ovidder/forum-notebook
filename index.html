@@ -3,14 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <title>Forum Notebook</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="notebook">
-        <h1>Мой блокнот</h1>
-        <table>
-            <tr><td>Первая запись</td></tr>
-        </table>
-    </div>
+    <article class="notebook-card" role="presentation">
+        <header class="notebook-cover">
+            <h1>Записная книжка</h1>
+            <p>Аккуратная таблица, готовая к вставке на форум.</p>
+        </header>
+        <section class="notebook-content">
+            <div class="notebook-caption">Содержание</div>
+            <table class="notebook-table">
+                <thead>
+                    <tr>
+                        <th>Дата</th>
+                        <th>Заметка</th>
+                        <th>Статус</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>12.05</td>
+                        <td>Первое впечатление о книге</td>
+                        <td>В процессе</td>
+                    </tr>
+                    <tr>
+                        <td>13.05</td>
+                        <td>Цитаты, которые стоит запомнить</td>
+                        <td>Готово</td>
+                    </tr>
+                    <tr>
+                        <td>14.05</td>
+                        <td>Новые вопросы для обсуждения</td>
+                        <td>Черновик</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Продолжайте заполнять строки при необходимости</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <p class="copy-hint">Скопируйте блок целиком и вставьте в HTML или BB-код с поддержкой HTML.</p>
+    </article>
 </body>
 </html>
